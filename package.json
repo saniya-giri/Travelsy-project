@@ -1,0 +1,30 @@
+{
+  "name": "travelsy-project",
+  "version": "1.0.0",
+  "description": "Bootstrap e-commerce website project",
+  "main": "index.js",
+  "scripts": {
+    "start": "vite",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/saniya-giri/Travelsy-project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/saniya-giri/Travelsy-project/issues"
+  },
+  "homepage": "https://github.com/saniya-giri/Travelsy-project#readme",
+  "devDependencies": {
+    "sass": "^1.109.0",
+    "vite": "^8.4.4"
+  },
+  "dependencies": {
+    "@popperjs/core": "^2.11.8",
+    "bootstrap": "^5.3.9"
+  }
+}
